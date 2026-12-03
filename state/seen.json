@@ -1,4 +1,10 @@
 {
  "cfg": "alertes-1794433754539.json",
- "seen": []
+ "seen": [
+  "Montpellier → Paris|2026-12-06|6202|AGDE|PARIS (intramuros)|08:11",
+  "Montpellier → Paris|2026-12-06|6202|BEZIERS|PARIS (intramuros)|07:55",
+  "Montpellier → Paris|2026-12-06|6202|NARBONNE|PARIS (intramuros)|07:38",
+  "Montpellier → Paris|2026-12-06|6202|PERPIGNAN|PARIS (intramuros)|07:00",
+  "Montpellier → Paris|2026-12-06|6202|SETE|PARIS (intramuros)|08:27"
+ ]
 }
