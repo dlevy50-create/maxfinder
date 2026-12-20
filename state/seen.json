@@ -1,4 +1,19 @@
 {
  "cfg": "alertes-1794433754539.json",
- "seen": []
+ "seen": [
+  "Montpellier → Paris|2026-12-20|6202|AGDE|PARIS (intramuros)|08:06",
+  "Montpellier → Paris|2026-12-20|6202|BEZIERS|PARIS (intramuros)|07:52",
+  "Montpellier → Paris|2026-12-20|6202|NARBONNE|PARIS (intramuros)|07:35",
+  "Montpellier → Paris|2026-12-20|6202|PERPIGNAN|PARIS (intramuros)|06:57",
+  "Montpellier → Paris|2026-12-20|6202|SETE|PARIS (intramuros)|08:22",
+  "Montpellier → Paris|2026-12-20|6250|MONTPELLIER SUD DE FRANCE|PARIS (intramuros)|07:50",
+  "Montpellier → Paris|2026-12-20|6250|NIMES PONT DU GARD|PARIS (intramuros)|08:12",
+  "Montpellier → Paris|2026-12-20|6252|AGDE|PARIS (intramuros)|11:06",
+  "Montpellier → Paris|2026-12-20|6252|BEZIERS|PARIS (intramuros)|10:52",
+  "Montpellier → Paris|2026-12-20|6252|NARBONNE|PARIS (intramuros)|10:36",
+  "Montpellier → Paris|2026-12-20|6252|PERPIGNAN|PARIS (intramuros)|09:57",
+  "Montpellier → Paris|2026-12-20|6252|SETE|PARIS (intramuros)|11:22",
+  "Montpellier → Paris|2026-12-20|6254|MONTPELLIER SUD DE FRANCE|PARIS (intramuros)|13:48",
+  "Montpellier → Paris|2026-12-20|6254|NIMES PONT DU GARD|PARIS (intramuros)|14:10"
+ ]
 }
